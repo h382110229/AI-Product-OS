@@ -1,0 +1,68 @@
+{
+  "compilerOptions": {
+    /* Target options - Compile to modern ECMAScript version */
+    "target": "ES2022",
+    
+    /* Library settings - Include DOM and next-generation ES APIs */
+    "lib": ["dom", "dom.iterable", "esnext"],
+    
+    /* Allow compilation of JavaScript files alongside TypeScript */
+    "allowJs": true,
+    
+    /* Skip type checking of declaration files to speed up compilation */
+    "skipLibCheck": true,
+    
+    /* Enable all strict type-checking options */
+    "strict": true,
+    
+    /* Do not emit compiler outputs (Next.js/SWC handles output generation) */
+    "noEmit": true,
+    
+    /* Enable support for importing CommonJS modules as ES6 modules */
+    "esModuleInterop": true,
+    
+    /* Specify module code generation */
+    "module": "esnext",
+    
+    /* Resolve modules using the modern bundler resolution strategy (standard for Next.js 14+) */
+    "moduleResolution": "bundler",
+    
+    /* Allow importing files with a .json extension */
+    "resolveJsonModule": true,
+    
+    /* Ensure that each file can be safely transpiled without relying on other imports */
+    "isolatedModules": true,
+    
+    /* Support React JSX in Next.js (preserve allows Next.js to handle compilation) */
+    "jsx": "preserve",
+    
+    /* Enable incremental compilation for faster build times */
+    "incremental": true,
+    
+    /* Next.js IDE plugin support for enhanced autocomplete/type assistance */
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    
+    /* Base URL and Path Aliases mapping */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  
+  /* Include next-env.d.ts, all project source files, and next-generated types */
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts"
+  ],
+  
+  /* Ignore node_modules directory */
+  "exclude": [
+    "node_modules"
+  ]
+}
